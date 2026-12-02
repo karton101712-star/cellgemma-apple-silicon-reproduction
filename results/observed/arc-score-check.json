@@ -1,0 +1,12 @@
+{
+  "additive": {
+    "conditions": 129,
+    "mean": 0.805921325156855,
+    "max_abs_difference": 1.5336702630097676e-07
+  },
+  "clipped_additive": {
+    "conditions": 129,
+    "mean": 0.8072803074768348,
+    "max_abs_difference": 1.5935268282696313e-07
+  }
+}

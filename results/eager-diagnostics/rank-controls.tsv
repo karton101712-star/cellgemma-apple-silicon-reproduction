@@ -1,0 +1,5 @@
+condition	backend	seed	type	pearson	gain	requested_up	requested_down	actual_up	actual_down
+AHR+FEV	mps	42	observed_residual_ranking	0.3899511992931366	-0.21388795971870422	3546	475	3546	475
+AHR+FEV	mps	42	gene_permutation_seed42	0.1569848358631134	-0.4468543231487274	3546	475	3546	475
+AHR+KLF1	mps	42	observed_residual_ranking	0.4165025055408478	-0.10707131028175354	2011	2026	2011	2026
+AHR+KLF1	mps	42	gene_permutation_seed42	0.36269259452819824	-0.16088122129440308	2011	2026	2011	2026

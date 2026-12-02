@@ -1,0 +1,72 @@
+[
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/GSE133344_filtered_barcodes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_barcodes.tsv.gz",
+    "sha256": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+    "encoding": "raw"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/GSE133344_filtered_cell_identities.csv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_cell_identities.csv.gz",
+    "sha256": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+    "encoding": "raw"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/GSE133344_filtered_genes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_genes.tsv.gz",
+    "sha256": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+    "encoding": "raw"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/GSE133344_filtered_matrix.mtx.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_matrix.mtx.gz",
+    "sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120",
+    "encoding": "raw"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/arc-anndata.py",
+    "url": "https://api.github.com/repos/ArcInstitute/cell-eval/git/blobs/3353461494264fbe436f54cc197cd6264c82dd2d",
+    "sha256": "7311472b9bdc3a787714949d88564dc57afecd69588b975411ada41415a2f71d",
+    "encoding": "github-blob"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/arc-types.py",
+    "url": "https://api.github.com/repos/ArcInstitute/cell-eval/git/blobs/5934128c1d73fe7f0926d10a2078b35d8e129068",
+    "sha256": "66f2414130a479f8c0b33c420618871ff18406fade42ed9cd0afdcc3813d9fef",
+    "encoding": "github-blob"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/cell-eval-tree.json",
+    "url": "https://api.github.com/repos/ArcInstitute/cell-eval/git/trees/6928cf8bd7a706040ccfd13119e4085726dee64a?recursive=1",
+    "sha256": "52f34643d272104cf8619cb4536fa6764d89e9430d81ef2fcfa7abb6505bbfe4",
+    "encoding": "raw"
+  },
+  {
+    "group": "norman",
+    "file": "experiment/norman/data/google-colab.ipynb",
+    "url": "https://api.github.com/repos/google-gemma/docs/git/blobs/4d28a2ba382549e8cdcf4fbd2972702dbc35e318",
+    "sha256": "a1cae04c206fdb735621d0afe1d14039dbb33823659c435a97ee4e4c17737fba",
+    "encoding": "github-blob"
+  },
+  {
+    "group": "dex",
+    "file": "experiment/data/GSE229084_geneCounts.tab.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE229nnn/GSE229084/suppl/GSE229084_geneCounts.tab.gz",
+    "sha256": "db961e988dfe8466d6a2426be60f2ec8976698648f48c1b52653fa65ed5ae466",
+    "encoding": "raw"
+  },
+  {
+    "group": "dex",
+    "file": "experiment/data/GSE229084_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE229nnn/GSE229084/matrix/GSE229084_series_matrix.txt.gz",
+    "sha256": "892ff4b7adcdb8f12f51e0f5d82e1263d09f11b36a5476ed7a3bf7c32c771198",
+    "encoding": "raw"
+  }
+]

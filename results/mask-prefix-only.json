@@ -1,0 +1,88 @@
+{
+  "mode": "individual_prefixes",
+  "forced_ids_sha256": "487e7981309457e96d829d5815b9e63259ed3deb9a40ba134eeedef13cde6608",
+  "calls": [
+    {
+      "dim": 512,
+      "length": 4625,
+      "count": 4
+    },
+    {
+      "dim": 512,
+      "length": 4627,
+      "count": 4
+    },
+    {
+      "dim": 512,
+      "length": 4657,
+      "count": 4
+    },
+    {
+      "dim": 512,
+      "length": 4753,
+      "count": 4
+    }
+  ],
+  "rows": [
+    {
+      "offset": 1,
+      "cpu": {
+        "top": 280575,
+        "tv_cpu": 0.0
+      },
+      "default": {
+        "top": 280575,
+        "tv_cpu": 0.02862295381044832
+      },
+      "explicit": {
+        "top": 280575,
+        "tv_cpu": 0.010437521702151915
+      }
+    },
+    {
+      "offset": 3,
+      "cpu": {
+        "top": 268471,
+        "tv_cpu": 0.0
+      },
+      "default": {
+        "top": 268471,
+        "tv_cpu": 0.048950530193703795
+      },
+      "explicit": {
+        "top": 268471,
+        "tv_cpu": 0.048671877250547294
+      }
+    },
+    {
+      "offset": 33,
+      "cpu": {
+        "top": 278072,
+        "tv_cpu": 0.0
+      },
+      "default": {
+        "top": 278072,
+        "tv_cpu": 0.02895112925708579
+      },
+      "explicit": {
+        "top": 278072,
+        "tv_cpu": 0.02147870376749583
+      }
+    },
+    {
+      "offset": 129,
+      "cpu": {
+        "top": 280656,
+        "tv_cpu": 0.0
+      },
+      "default": {
+        "top": 280656,
+        "tv_cpu": 0.023784076365870148
+      },
+      "explicit": {
+        "top": 280656,
+        "tv_cpu": 0.019483035864599946
+      }
+    }
+  ]
+}

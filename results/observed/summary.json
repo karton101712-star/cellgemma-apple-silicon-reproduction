@@ -1,0 +1,48 @@
+{
+  "model_gene_count": 18149,
+  "mapped": 18135,
+  "barcodes": 111668,
+  "identified": 111445,
+  "eligible_cells": 91168,
+  "used_cells": 88803,
+  "total_profiles": 29601,
+  "conditions_scored": 129,
+  "means": {
+    "additive": 0.8059213299583579,
+    "clipped_additive": 0.8072802966298678,
+    "split_half": 0.7124802640086003
+  },
+  "sem": {
+    "additive": 0.012477381519683682,
+    "clipped_additive": 0.012354102239886438,
+    "split_half": 0.016954734040976128
+  },
+  "range": {
+    "additive": {
+      "min": 0.17479639138528058,
+      "max": 0.9409273779242707
+    },
+    "clipped_additive": {
+      "min": 0.1860511193853454,
+      "max": 0.9420122939597564
+    },
+    "split_half": {
+      "min": -0.022101012904212777,
+      "max": 0.9367261372692591
+    }
+  },
+  "fixtures": [
+    [
+      "AHR+FEV",
+      1,
+      0
+    ],
+    [
+      "AHR+KLF1",
+      1,
+      0
+    ]
+  ],
+  "identity_check": 0.9999999999999999,
+  "negation_check": -0.9999999999999999
+}

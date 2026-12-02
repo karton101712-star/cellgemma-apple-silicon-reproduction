@@ -1,0 +1,75 @@
+file	bytes	sha256	provenance	license
+.gitignore	94	d3b91e8c35925b26074ad1c38d9fad834d840a22e54c3a025e9c699facc67c65	Release documentation or locally authored reproduction code	Apache-2.0
+CITATION.cff	840	d99302fb5c1498feba4d9a3e2632dd93045c9a307ae0814c70eeee443aaee239	Release documentation or locally authored reproduction code	Apache-2.0
+LICENSE	11357	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	Apache Software Foundation standard license text	Apache-2.0
+NOTICE.md	5930	2f889c5ebd1128733934c51e15ed8155cee7132c71d1b9adcb30cebd12c2eb80	Release documentation or locally authored reproduction code	Apache-2.0
+README.md	5781	735e51b130dca613f5c839116070f2dac6d85a6e4ddee3d2acf08ae9d52cdf18	Release documentation or locally authored reproduction code	Apache-2.0
+RELEASE-CHECKLIST.md	3792	635e8ee601fc1a3dc25ded0240a4b9efe113b634afa2b65328dfd0a36c546f90	Release documentation or locally authored reproduction code	Apache-2.0
+REPORT.md	16408	f6c56da684d8059952dc58274699e4dbb236cfb897af1bc2b97fecf71d4ecfd8	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/analyze.py	7893	9259d0026eaa538aa00990db652e67a3ebea113662e610698f255ef742aefac3	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/dex.txt	147	4ac94645b830d41162b8ab233b51d743be1077edac7d20bd4fb0402c9e00e461	Locally assembled public drug condition	Apache-2.0
+experiment/norman/analyze_runs.py	8986	b89dfbd62f1a581e004cc414cd0cb9b01bbd2a2da3e891cdc3a2319cedfe1bd1	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/check_arc.py	2323	e50b84b1c3d01efec298233bc279bcb7a4e199e82f4e53a89587bc89dfc8674d	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/check_reference.py	3027	2ebd24a5528fe012f757e6263514d5cf99467220cb0822bdf9a74b92478a6b1b	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/compare_attention.py	2405	789e007bf53d6d66c0e33f6bbbd513aa6a313261769061bd8c9d35169b24334e	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/get_matrix.py	2899	7bd4a90a0285f196fe00f7f1fd9ec6851113dfdc93574eea791d713d5e936aaf	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/prefix_check.py	4320	620888be3633c31858487f25cc43b31ad1bc9dd3df4d698dd54ec835178994bf	Release documentation or locally authored reproduction code	Apache-2.0
+experiment/norman/prepare.py	10893	ea065097aa31febbf1a7290a259ede8d9d5605b8195f5d08c7a250f2276feba6	Release documentation or locally authored reproduction code	Apache-2.0
+figures/backend-comparison.png	100474	ec70c736153a059999b013393d9911867a6cfd04a0a050551d59dfbf40d03839	Locally measured or computed research output	Apache-2.0
+figures/dex-validation.png	80559	36778c0495acbf10b3636212012234e4ed17764695ed43864d1ed0ec83e42312	Locally measured or computed research output	Apache-2.0
+figures/mask-control.png	69829	8a6dfbf31e6dbe7c4435a1b770732f37673fb7b771ee1b1a51b9d6299c7d0d23	Locally measured or computed research output	Apache-2.0
+figures/pilot-gains.png	48190	cc18ca9c5935401dd46d50d9bac365af92b3ead943071de075ce1d9bfa1f1816	Locally measured or computed research output	Apache-2.0
+figures/split-controls.png	234545	2ad3612df92f10ec636b103b957cafb468fae420a4f3c3378a31caacddb60f4c	Locally measured or computed research output	Apache-2.0
+provenance/checkpoint.json	10454	d438a055868c738f9e217c6e9cbd45e0cc541cfd63f79f5258caedee350b3034	Public source URLs and integrity metadata	factual metadata
+provenance/hgnc-ensembl-symbol.tsv.gz	276255	f20834123903450f011ad598019cc2d02b4137194e4612011fa06a4406877a75	HGNC projection	CC0-1.0
+provenance/inputs.json	3172	504b947eade4f54335ed293a42dda02a3b51e20e8df0a5909fce1d10e890826f	Public source URLs and integrity metadata	factual metadata
+reproduce.sh	2467	57993fc8c79003034663ff8c825a17986927df2ba4258f52a414038cd622e482	Release documentation or locally authored reproduction code	Apache-2.0
+requirements.lock	1042	eca4ab905db91ce0747a89c2ba25f1029b2063168e1c11abe25f8f044734dafd	Release documentation or locally authored reproduction code	Apache-2.0
+results/capture-comparison.tsv	211	3d34144d165e34ccaa02bac722faf85348bd53a2bcad802a567002ee92c1b2ce	Locally measured or computed research output	Apache-2.0
+results/causal-mask-2.14.jsonl	1091	8bd706db7e83ffb70f291e4705d588228f036c374e06cf333c8fba35c81e59e7	Locally measured or computed research output	Apache-2.0
+results/causal-mask.jsonl	1091	a2081a3ebe6f10a63abe02f1f0f5594592a2da357413c387af84bb416960c857	Locally measured or computed research output	Apache-2.0
+results/deployment/benchmarks.tsv	1911	d023cd27bbb5218b4fbba426e9318b2f1a2dcd3930e5c215cf38addd29b0c384	Locally measured or computed research output	Apache-2.0
+results/deployment/comparison.json	2652	0a9905ac9b23ac8ac0f0f95919407e51091a425b47c4c0b78b95c2599da2d93b	Locally measured or computed research output	Apache-2.0
+results/deployment/decoder-replay.json	523	7f5f6e89359567b5fbda8063b62f03f9b41047b904b3a7fcbc91dd4a62d679fc	Locally measured or computed research output	Apache-2.0
+results/deployment/gguf-greedy/comparison.json	1671	5a17e98f8d02fa91142829e9cf8e568a60a53951a6bd4ae2b77a95cacf35581f	Locally measured or computed research output	Apache-2.0
+results/deployment/gguf-tokenizer.json	201	194c64784cdc64b90316d95f93d6b611cf17cedad96aa5b927361a9559f9f706	Locally measured or computed research output	Apache-2.0
+results/dex/markers.tsv	3115	8e350c23e0d89a449c014cf3fe69ba2025e172f046424ae9a5c33c000f7a4e34	Locally measured or computed research output	Apache-2.0
+results/dex/pearson.tsv	126	ead530da362fd73b1b435f4fc1d619fd5da2cfa2771d8f5b94daec931f014b70	Locally measured or computed research output	Apache-2.0
+results/dex/samples.tsv	839	bec92f637abbcb383c80ca3f2f56ef3eee05ae083694131938c702d6dfecdef4	Locally measured or computed research output	Apache-2.0
+results/dex/statistics.json	4524	d3fca234a3f14fcc7f5e448465e6b2af209d9878cc7d8f83b563b212c905bd31	Locally measured or computed research output	Apache-2.0
+results/diagnostics/all-scores.tsv	14860	0f950b3ea72556d15bc72c58d728d585f15f1d905d9f7367ddd5b89e0e9d38f6	Locally measured or computed research output	Apache-2.0
+results/diagnostics/by-condition.tsv	556	cd7cd5ef565a153e3fa629c6139cb695b60e5060c4369bb160cdfd7e2394f3c5	Locally measured or computed research output	Apache-2.0
+results/diagnostics/rank-controls.tsv	2457	69508f1d7aac34996483a4cc130403acf52086b2c1122345be7d4638bce8ac7e	Locally measured or computed research output	Apache-2.0
+results/eager-diagnostics/all-scores.tsv	2642	006e1512c1f6567a2bf28c5ce6e879f3f04f7c135f9afe6bda725a5db8b8157f	Locally measured or computed research output	Apache-2.0
+results/eager-diagnostics/by-condition.tsv	323	339385971a69d75ef05e7840f6aa4f35a6bf4c56f7e7120e79d3d2ecc6dd84cc	Locally measured or computed research output	Apache-2.0
+results/eager-diagnostics/matched-length.tsv	737	9a83f22897dbfa825482b5541b0a5e140970a2fdef427eb3356ea20b9ab5bc87	Locally measured or computed research output	Apache-2.0
+results/eager-diagnostics/rank-controls.tsv	489	fbc2a611ddf1bb93321cafce0ea44505c8aaeda3785aa2aae3a01377924fe5f2	Locally measured or computed research output	Apache-2.0
+results/mask-intervention.json	1315	9244628bbd81289905affebffa3dbfcea7fc3569833cdf3e610edfd7693a4b34	Locally measured or computed research output	Apache-2.0
+results/mask-prefix-only.json	1564	2fe2ea3b10f5a1a727087da5ab56428e5bf9bb3b46a479da98c58b074fa12ac2	Locally measured or computed research output	Apache-2.0
+results/observed/arc-score-check.json	259	16a7842e7fa6c05675fd36d149983e379e86cf70323e55a98b8b740009e03343	Locally measured or computed research output	Apache-2.0
+results/observed/condition-scores.tsv	9658	5043affcc87698eec82d98d893ec49d0c5329091219ef1d6c911a4c08d11dfbf	Locally measured or computed research output	Apache-2.0
+results/observed/split-control-sensitivity.tsv	8985	8a28d238eb0e2049513e3c2858feaaf067007f43ff889a3463bc418bedbea5a5	Locally measured or computed research output	Apache-2.0
+results/observed/summary.json	972	94b8a7f9a5a4ca8827b7b57ca9c9c29103b41bcbfe192810b54937e7c54f8949	Locally measured or computed research output	Apache-2.0
+results/operator-probe.jsonl	1345	c82c83d8e86bfaac3fa0f5edeecabe3b55ed2d1bb59b5d33b1e0b5e92113c207	Locally measured or computed research output	Apache-2.0
+results/output-tokens.npz	121169	0c8f3a94ac631f464e845545f85eabd65617daf3a626afb5ff01a66611976db9	Locally measured or computed research output	Apache-2.0
+results/pilot-observed/condition-scores.tsv	9233	732a6d61ed683d1ffcf061244c90447aa54b745a246e4eb463fdb69c9fdd3383	Locally measured or computed research output	Apache-2.0
+results/prefix-k562/comparison.json	2928	4d6487ca2554d23093d3160c736734eac01f8705295df50db879e776a7aaa6ec	Locally measured or computed research output	Apache-2.0
+results/prefix-norman/comparison.json	3848	446aba262b991a07c00acf7c85e96a48db803f21f7ad6f12542f12ee07bc0e37	Locally measured or computed research output	Apache-2.0
+results/prefix-norman-genes/comparison.json	3887	426f426c0d7c2e620a5d1026041c869e1de96a2cd205aefe538e99d84c4a4c8e	Locally measured or computed research output	Apache-2.0
+results/reference-replay.json	2718	c63881150036c7f806adcbcf11850256cd4397fdcd16c3ac6f1dfc7638106422	Locally measured or computed research output	Apache-2.0
+results/run-index.json	26692	f2f8e2bd19048d7e681f04a1bda55eb8b6a8778c327ec81f25d22f434b24eefb	Locally measured or computed research output	Apache-2.0
+scripts/compare_backends.py	5760	998b6e0a2592682b97de54e81a7f1ff28933893f6d99d466b122d3884049d373	Release documentation or locally authored reproduction code	Apache-2.0
+scripts/expression.py	5465	9f8055f5ef0a384451e1a48bc28b86671195f3e0cb7ea23b96b4675b8be478fd	Local adaptation of released inference examples	Apache-2.0
+scripts/fetch_inputs.py	2837	46b50ecb3480d2325eda53edf02c0771d9f9d2d08376d3d7cdd5d0e7ebaa6d14	Release documentation or locally authored reproduction code	Apache-2.0
+scripts/predict.py	9643	2bf79594f7a5f2d6cb671f2acee3b13cfa1f0b085b290e64f188dfd70e84e210	Local adaptation of released inference examples	Apache-2.0
+scripts/replay.py	3098	fe591dae9bae643ad100176e4798e9964a32cb46479f708feb96a3306cca859b	Release documentation or locally authored reproduction code	Apache-2.0
+scripts/review.py	3171	568acc1a17e6c8275b14f512e0322022646e66a0f521eb4a2d16cbbdca8d1266	Release documentation or locally authored reproduction code	Apache-2.0
+scripts/secondary.py	1092	9b6db415aa28a5a9d24d30eb8593381735a908b7e02ddde3bed3b1838a453ac5	Release documentation or locally authored reproduction code	Apache-2.0
+scripts/test_gguf.py	5544	89ee60a3472104da202964e14bfb8537694ad9ff1a48a988878e14ab3d363959	Release documentation or locally authored reproduction code	Apache-2.0
+technical/MPS-SDPA.md	6993	98da7e9e687ba93429cf63f01b9a8bd4ba263087f834c53cd8555ba10aff7a37	Release documentation or locally authored reproduction code	Apache-2.0
+technical/causal_mask.py	1275	58b06b1f47138aca75c91450befd69b08ace7b1872fc7c5e2593cbcb24bc8b29	Release documentation or locally authored reproduction code	Apache-2.0
+technical/deployment.sh	744	ae7e0de03a31d21c238a77abdd04f65a0d40197b4182302bacd09a46eebbfc78	Release documentation or locally authored reproduction code	Apache-2.0
+technical/model_mask_control.py	2729	5943b7d4f4923fe4afa0951cbee3f929d0a8cae225dc8e7af77662cd4e655ee0	Release documentation or locally authored reproduction code	Apache-2.0
+technical/plot_mask.py	1040	3865a153b4b29f7d5600cb333e4b6e899a52dc106eab13889d0d32511db5e95e	Release documentation or locally authored reproduction code	Apache-2.0
+technical/prefixes.sh	1226	37eeeba37a099377119ef54d5f7ea5c282ef43cb58a20ed722224cd8adf1a6bb	Release documentation or locally authored reproduction code	Apache-2.0
+technical/sdpa_probe.py	2018	bd510141c9c8c1c8ac6c3293348e336af25a40197a6867b262c948467ede4bf0	Release documentation or locally authored reproduction code	Apache-2.0

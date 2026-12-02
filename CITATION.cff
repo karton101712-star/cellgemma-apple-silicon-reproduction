@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this release by title, version and date. Also cite the original CellGemma report and source assays."
+title: "Independent CellGemma reproduction on Apple Silicon: Norman K562 evaluation and MPS attention diagnostics"
+authors:
+  - name: "karton101712-star"
+type: software
+version: "0.1.0"
+abstract: "A BF16 local implementation and same-source perturbation evaluation, with signed-rank replay, control-sampling sensitivity and a reduced Apple Metal attention diagnostic."
+keywords:
+  - reproducibility
+  - single-cell transcriptomics
+  - Apple Silicon
+  - attention
+date-released: "2026-12-02"
+repository-code: "https://github.com/karton101712-star/cellgemma-apple-silicon-reproduction"
+url: "https://github.com/karton101712-star/cellgemma-apple-silicon-reproduction/releases/tag/v0.1.0"
+license: Apache-2.0

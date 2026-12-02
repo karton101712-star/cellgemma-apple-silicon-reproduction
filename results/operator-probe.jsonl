@@ -1,0 +1,6 @@
+{"torch": "2.15.0", "macos": "27.2.1", "length": 128, "head_dim": 256, "window": 512, "scale": 1.0, "query_rows": [0, 32, 64, 126, 127], "max_abs": 0.008086204528808594, "relative_l2": 0.0011528971372172236, "all_finite": true}
+{"torch": "2.15.0", "macos": "27.2.1", "length": 128, "head_dim": 512, "window": 0, "scale": 1.0, "query_rows": [0, 32, 64, 126, 127], "max_abs": 4.8974609375, "relative_l2": 0.6599331498146057, "all_finite": true}
+{"torch": "2.15.0", "macos": "27.2.1", "length": 1024, "head_dim": 256, "window": 512, "scale": 1.0, "query_rows": [0, 256, 512, 1022, 1023], "max_abs": 0.007802248001098633, "relative_l2": 0.0012881432194262743, "all_finite": true}
+{"torch": "2.15.0", "macos": "27.2.1", "length": 1024, "head_dim": 512, "window": 0, "scale": 1.0, "query_rows": [0, 256, 512, 1022, 1023], "max_abs": 5.15625, "relative_l2": 0.6315881013870239, "all_finite": true}
+{"torch": "2.15.0", "macos": "27.2.1", "length": 4753, "head_dim": 256, "window": 512, "scale": 1.0, "query_rows": [0, 1188, 2376, 4751, 4752], "max_abs": 0.007779359817504883, "relative_l2": 0.0012384954607114196, "all_finite": true}
+{"torch": "2.15.0", "macos": "27.2.1", "length": 4753, "head_dim": 512, "window": 0, "scale": 1.0, "query_rows": [0, 1188, 2376, 4751, 4752], "max_abs": 5.2109375, "relative_l2": 0.6522144675254822, "all_finite": true}
